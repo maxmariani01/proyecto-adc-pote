@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/maximomariani/esp/proyecto-adc-pote/build/CMakeFiles/bootloader
+/home/maximomariani/esp/proyecto-adc-pote/build/CMakeFiles/bootloader.rule
+/home/maximomariani/esp/proyecto-adc-pote/build/CMakeFiles/bootloader-complete.rule
+/home/maximomariani/esp/proyecto-adc-pote/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/maximomariani/esp/proyecto-adc-pote/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/maximomariani/esp/proyecto-adc-pote/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/maximomariani/esp/proyecto-adc-pote/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/maximomariani/esp/proyecto-adc-pote/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/maximomariani/esp/proyecto-adc-pote/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/maximomariani/esp/proyecto-adc-pote/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

@@ -1,0 +1,488 @@
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x1 (POWERON),boot:0xc (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5820,len:0x1738
+load:0x403cc710,len:0xb9c
+load:0x403ce710,len:0x2e4c
+entry 0x403cc71a
+[0;32mI (30) boot: ESP-IDF v5.3.1 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Oct 17 2025 17:45:03[0m
+[0;32mI (30) boot: chip revision: v0.3[0m
+[0;32mI (33) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (38) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (47) boot: Enabling RNG early entropy source...[0m
+[0;32mI (53) boot: Partition Table:[0m
+[0;32mI (56) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (64) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (71) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (79) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (86) boot: End of partition table[0m
+[0;32mI (90) esp_image: segment 0: paddr=00010020 vaddr=3c020020 size=09438h ( 37944) map[0m
+[0;32mI (105) esp_image: segment 1: paddr=00019460 vaddr=3fc8b400 size=013b4h (  5044) load[0m
+[0;32mI (108) esp_image: segment 2: paddr=0001a81c vaddr=40380000 size=057fch ( 22524) load[0m
+[0;32mI (120) esp_image: segment 3: paddr=00020020 vaddr=42000020 size=17b28h ( 97064) map[0m
+[0;32mI (139) esp_image: segment 4: paddr=00037b50 vaddr=403857fc size=05bd0h ( 23504) load[0m
+[0;32mI (144) esp_image: segment 5: paddr=0003d728 vaddr=50000200 size=00004h (     4) load[0m
+[0;32mI (148) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (151) boot: Disabling RNG early entropy source...[0m
+[0;32mI (168) cpu_start: Unicore app[0m
+[0;32mI (177) cpu_start: Pro cpu start user code[0m
+[0;32mI (177) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (177) app_init: Application information:[0m
+[0;32mI (180) app_init: Project name:     proyecto-adc-pote[0m
+[0;32mI (185) app_init: App version:      1[0m
+[0;32mI (190) app_init: Compile time:     Oct 17 2025 17:44:38[0m
+[0;32mI (196) app_init: ELF file SHA256:  28bc5fb73...[0m
+[0;32mI (201) app_init: ESP-IDF:          v5.3.1[0m
+[0;32mI (206) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (210) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (215) efuse_init: Chip rev:         v0.3[0m
+[0;32mI (220) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (227) heap_init: At 3FC8D6B0 len 00032950 (202 KiB): RAM[0m
+[0;32mI (234) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (241) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (248) heap_init: At 50000204 len 00001DE4 (7 KiB): RTCRAM[0m
+[0;32mI (255) spi_flash: detected chip: generic[0m
+[0;32mI (258) spi_flash: flash io: dio[0m
+[0;33mW (262) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (276) sleep: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (282) sleep: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (290) main_task: Started on CPU0[0m
+[0;32mI (300) main_task: Calling app_main()[0m
+[0;32mI (300) gpio: GPIO[3]| InputEn: 0| OutputEn: 1| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (300) gpio: GPIO[0]| InputEn: 0| OutputEn: 0| OpenDrain: 0| Pullup: 0| Pulldown: 0| Intr:0 [0m
+[0;32mI (310) ADC: raw=4095[0m
+[0;32mI (410) ADC: raw=4095[0m
+[0;32mI (510) ADC: raw=4095[0m
+[0;32mI (610) ADC: raw=4095[0m
+[0;32mI (710) ADC: raw=4095[0m
+[0;32mI (810) ADC: raw=4095[0m
+[0;32mI (910) ADC: raw=4095[0m
+[0;32mI (1010) ADC: raw=4095[0m
+[0;32mI (1110) ADC: raw=4095[0m
+[0;32mI (1210) ADC: raw=4095[0m
+[0;32mI (1310) ADC: raw=4095[0m
+[0;32mI (1410) ADC: raw=4095[0m
+[0;32mI (1510) ADC: raw=4095[0m
+[0;32mI (1610) ADC: raw=4095[0m
+[0;32mI (1710) ADC: raw=4095[0m
+[0;32mI (1810) ADC: raw=4095[0m
+[0;32mI (1910) ADC: raw=4095[0m
+[0;32mI (2010) ADC: raw=4095[0m
+[0;32mI (2110) ADC: raw=4095[0m
+[0;32mI (2210) ADC: raw=4095[0m
+[0;32mI (2310) ADC: raw=4095[0m
+[0;32mI (2410) ADC: raw=4095[0m
+[0;32mI (2510) ADC: raw=4095[0m
+[0;32mI (2610) ADC: raw=4095[0m
+[0;32mI (2710) ADC: raw=4095[0m
+[0;32mI (2810) ADC: raw=4095[0m
+[0;32mI (2910) ADC: raw=4095[0m
+[0;32mI (3010) ADC: raw=4095[0m
+[0;32mI (3110) ADC: raw=4095[0m
+[0;32mI (3210) ADC: raw=4095[0m
+[0;32mI (3310) ADC: raw=4095[0m
+[0;32mI (3410) ADC: raw=4095[0m
+[0;32mI (3510) ADC: raw=4095[0m
+[0;32mI (3610) ADC: raw=4095[0m
+[0;32mI (3710) ADC: raw=4095[0m
+[0;32mI (3810) ADC: raw=4095[0m
+[0;32mI (3910) ADC: raw=4095[0m
+[0;32mI (4010) ADC: raw=4095[0m
+[0;32mI (4110) ADC: raw=4095[0m
+[0;32mI (4210) ADC: raw=4095[0m
+[0;32mI (4310) ADC: raw=4095[0m
+[0;32mI (4410) ADC: raw=4095[0m
+[0;32mI (4510) ADC: raw=4095[0m
+[0;32mI (4610) ADC: raw=4095[0m
+[0;32mI (4710) ADC: raw=4095[0m
+[0;32mI (4810) ADC: raw=4095[0m
+[0;32mI (4910) ADC: raw=4095[0m
+[0;32mI (5010) ADC: raw=4095[0m
+[0;32mI (5110) ADC: raw=4095[0m
+[0;32mI (5210) ADC: raw=4095[0m
+[0;32mI (5310) ADC: raw=4095[0m
+[0;32mI (5410) ADC: raw=4095[0m
+[0;32mI (5510) ADC: raw=4095[0m
+[0;32mI (5610) ADC: raw=4095[0m
+[0;32mI (5710) ADC: raw=4095[0m
+[0;32mI (5810) ADC: raw=4095[0m
+[0;32mI (5910) ADC: raw=4095[0m
+[0;32mI (6010) ADC: raw=4095[0m
+[0;32mI (6110) ADC: raw=4095[0m
+[0;32mI (6210) ADC: raw=4095[0m
+[0;32mI (6310) ADC: raw=4095[0m
+[0;32mI (6410) ADC: raw=4095[0m
+[0;32mI (6510) ADC: raw=3901[0m
+[0;32mI (6610) ADC: raw=3870[0m
+[0;32mI (6710) ADC: raw=3870[0m
+[0;32mI (6810) ADC: raw=3869[0m
+[0;32mI (6910) ADC: raw=3870[0m
+[0;32mI (7010) ADC: raw=3869[0m
+[0;32mI (7110) ADC: raw=3868[0m
+[0;32mI (7210) ADC: raw=3871[0m
+[0;32mI (7310) ADC: raw=3871[0m
+[0;32mI (7410) ADC: raw=3869[0m
+[0;32mI (7510) ADC: raw=3870[0m
+[0;32mI (7610) ADC: raw=3881[0m
+[0;32mI (7710) ADC: raw=3870[0m
+[0;32mI (7810) ADC: raw=3869[0m
+[0;32mI (7910) ADC: raw=3882[0m
+[0;32mI (8010) ADC: raw=3867[0m
+[0;32mI (8110) ADC: raw=3864[0m
+[0;32mI (8210) ADC: raw=3751[0m
+[0;32mI (8310) ADC: raw=3533[0m
+[0;32mI (8410) ADC: raw=3229[0m
+[0;32mI (8510) ADC: raw=2954[0m
+[0;32mI (8610) ADC: raw=2727[0m
+[0;32mI (8710) ADC: raw=2601[0m
+[0;32mI (8810) ADC: raw=2555[0m
+[0;32mI (8910) ADC: raw=2553[0m
+[0;32mI (9010) ADC: raw=2552[0m
+[0;32mI (9110) ADC: raw=2554[0m
+[0;32mI (9210) ADC: raw=2554[0m
+[0;32mI (9310) ADC: raw=2554[0m
+[0;32mI (9410) ADC: raw=2552[0m
+[0;32mI (9510) ADC: raw=2556[0m
+[0;32mI (9610) ADC: raw=2552[0m
+[0;32mI (9710) ADC: raw=2543[0m
+[0;32mI (9810) ADC: raw=2553[0m
+[0;32mI (9910) ADC: raw=2543[0m
+[0;32mI (10010) ADC: raw=2553[0m
+[0;32mI (10110) ADC: raw=2552[0m
+[0;32mI (10210) ADC: raw=2553[0m
+[0;32mI (10310) ADC: raw=2552[0m
+[0;32mI (10410) ADC: raw=2573[0m
+[0;32mI (10510) ADC: raw=2544[0m
+[0;32mI (10610) ADC: raw=2552[0m
+[0;32mI (10710) ADC: raw=2552[0m
+[0;32mI (10810) ADC: raw=2557[0m
+[0;32mI (10910) ADC: raw=2551[0m
+[0;32mI (11010) ADC: raw=2553[0m
+[0;32mI (11110) ADC: raw=2504[0m
+[0;32mI (11210) ADC: raw=2268[0m
+[0;32mI (11310) ADC: raw=2016[0m
+[0;32mI (11410) ADC: raw=1708[0m
+[0;32mI (11510) ADC: raw=1467[0m
+[0;32mI (11610) ADC: raw=1312[0m
+[0;32mI (11710) ADC: raw=1177[0m
+[0;32mI (11810) ADC: raw=1022[0m
+[0;32mI (11910) ADC: raw=906[0m
+[0;32mI (12010) ADC: raw=781[0m
+[0;32mI (12110) ADC: raw=653[0m
+[0;32mI (12210) ADC: raw=520[0m
+[0;32mI (12310) ADC: raw=360[0m
+[0;32mI (12410) ADC: raw=288[0m
+[0;32mI (12510) ADC: raw=268[0m
+[0;32mI (12610) ADC: raw=268[0m
+[0;32mI (12710) ADC: raw=270[0m
+[0;32mI (12810) ADC: raw=269[0m
+[0;32mI (12910) ADC: raw=268[0m
+[0;32mI (13010) ADC: raw=251[0m
+[0;32mI (13110) ADC: raw=220[0m
+[0;32mI (13210) ADC: raw=186[0m
+[0;32mI (13310) ADC: raw=152[0m
+[0;32mI (13410) ADC: raw=111[0m
+[0;32mI (13510) ADC: raw=87[0m
+[0;32mI (13610) ADC: raw=77[0m
+[0;32mI (13710) ADC: raw=59[0m
+[0;32mI (13810) ADC: raw=56[0m
+[0;32mI (13910) ADC: raw=62[0m
+[0;32mI (14010) ADC: raw=59[0m
+[0;32mI (14110) ADC: raw=62[0m
+[0;32mI (14210) ADC: raw=59[0m
+[0;32mI (14310) ADC: raw=39[0m
+[0;32mI (14410) ADC: raw=18[0m
+[0;32mI (14510) ADC: raw=3[0m
+[0;32mI (14610) ADC: raw=1[0m
+[0;32mI (14710) ADC: raw=0[0m
+[0;32mI (14810) ADC: raw=0[0m
+[0;32mI (14910) ADC: raw=4[0m
+[0;32mI (15010) ADC: raw=1[0m
+[0;32mI (15110) ADC: raw=1[0m
+[0;32mI (15210) ADC: raw=4[0m
+[0;32mI (15310) ADC: raw=2[0m
+[0;32mI (15410) ADC: raw=1[0m
+[0;32mI (15510) ADC: raw=1[0m
+[0;32mI (15610) ADC: raw=18[0m
+[0;32mI (15710) ADC: raw=28[0m
+[0;32mI (15810) ADC: raw=27[0m
+[0;32mI (15910) ADC: raw=29[0m
+[0;32mI (16010) ADC: raw=29[0m
+[0;32mI (16110) ADC: raw=38[0m
+[0;32mI (16210) ADC: raw=38[0m
+[0;32mI (16310) ADC: raw=29[0m
+[0;32mI (16410) ADC: raw=31[0m
+[0;32mI (16510) ADC: raw=40[0m
+[0;32mI (16610) ADC: raw=56[0m
+[0;32mI (16710) ADC: raw=72[0m
+[0;32mI (16810) ADC: raw=77[0m
+[0;32mI (16910) ADC: raw=88[0m
+[0;32mI (17010) ADC: raw=90[0m
+[0;32mI (17110) ADC: raw=88[0m
+[0;32mI (17210) ADC: raw=88[0m
+[0;32mI (17310) ADC: raw=88[0m
+[0;32mI (17410) ADC: raw=89[0m
+[0;32mI (17510) ADC: raw=103[0m
+[0;32mI (17610) ADC: raw=123[0m
+[0;32mI (17710) ADC: raw=138[0m
+[0;32mI (17810) ADC: raw=153[0m
+[0;32mI (17910) ADC: raw=172[0m
+[0;32mI (18010) ADC: raw=192[0m
+[0;32mI (18110) ADC: raw=207[0m
+[0;32mI (18210) ADC: raw=206[0m
+[0;32mI (18310) ADC: raw=205[0m
+[0;32mI (18410) ADC: raw=217[0m
+[0;32mI (18510) ADC: raw=206[0m
+[0;32mI (18610) ADC: raw=216[0m
+[0;32mI (18710) ADC: raw=220[0m
+[0;32mI (18810) ADC: raw=248[0m
+[0;32mI (18910) ADC: raw=269[0m
+[0;32mI (19010) ADC: raw=297[0m
+[0;32mI (19110) ADC: raw=336[0m
+[0;32mI (19210) ADC: raw=364[0m
+[0;32mI (19310) ADC: raw=364[0m
+[0;32mI (19410) ADC: raw=362[0m
+[0;32mI (19510) ADC: raw=363[0m
+[0;32mI (19610) ADC: raw=359[0m
+[0;32mI (19710) ADC: raw=380[0m
+[0;32mI (19810) ADC: raw=491[0m
+[0;32mI (19910) ADC: raw=616[0m
+[0;32mI (20010) ADC: raw=713[0m
+[0;32mI (20110) ADC: raw=813[0m
+[0;32mI (20210) ADC: raw=840[0m
+[0;32mI (20310) ADC: raw=906[0m
+[0;32mI (20410) ADC: raw=943[0m
+[0;32mI (20510) ADC: raw=988[0m
+[0;32mI (20610) ADC: raw=1040[0m
+[0;32mI (20710) ADC: raw=1117[0m
+[0;32mI (20810) ADC: raw=1176[0m
+[0;32mI (20910) ADC: raw=1231[0m
+[0;32mI (21010) ADC: raw=1255[0m
+[0;32mI (21110) ADC: raw=1279[0m
+[0;32mI (21210) ADC: raw=1336[0m
+[0;32mI (21310) ADC: raw=1359[0m
+[0;32mI (21410) ADC: raw=1513[0m
+[0;32mI (21510) ADC: raw=1471[0m
+[0;32mI (21610) ADC: raw=1480[0m
+[0;32mI (21710) ADC: raw=1472[0m
+[0;32mI (21810) ADC: raw=1481[0m
+[0;32mI (21910) ADC: raw=1609[0m
+[0;32mI (22010) ADC: raw=1903[0m
+[0;32mI (22110) ADC: raw=2191[0m
+[0;32mI (22210) ADC: raw=2430[0m
+[0;32mI (22310) ADC: raw=2647[0m
+[0;32mI (22410) ADC: raw=2717[0m
+[0;32mI (22510) ADC: raw=2744[0m
+[0;32mI (22610) ADC: raw=2862[0m
+[0;32mI (22710) ADC: raw=2954[0m
+[0;32mI (22810) ADC: raw=3016[0m
+[0;32mI (22910) ADC: raw=3007[0m
+[0;32mI (23010) ADC: raw=3007[0m
+[0;32mI (23110) ADC: raw=3016[0m
+[0;32mI (23210) ADC: raw=3006[0m
+[0;32mI (23310) ADC: raw=3007[0m
+[0;32mI (23410) ADC: raw=3014[0m
+[0;32mI (23510) ADC: raw=3015[0m
+[0;32mI (23610) ADC: raw=3008[0m
+[0;32mI (23710) ADC: raw=3018[0m
+[0;32mI (23810) ADC: raw=3015[0m
+[0;32mI (23910) ADC: raw=3016[0m
+[0;32mI (24010) ADC: raw=3008[0m
+[0;32mI (24110) ADC: raw=3007[0m
+[0;32mI (24210) ADC: raw=3015[0m
+[0;32mI (24310) ADC: raw=3015[0m
+[0;32mI (24410) ADC: raw=3072[0m
+[0;32mI (24510) ADC: raw=3276[0m
+[0;32mI (24610) ADC: raw=3485[0m
+[0;32mI (24710) ADC: raw=3611[0m
+[0;32mI (24810) ADC: raw=3769[0m
+[0;32mI (24910) ADC: raw=3993[0m
+[0;32mI (25010) ADC: raw=4095[0m
+[0;32mI (25110) ADC: raw=4095[0m
+[0;32mI (25210) ADC: raw=4095[0m
+[0;32mI (25310) ADC: raw=4095[0m
+[0;32mI (25410) ADC: raw=4095[0m
+[0;32mI (25510) ADC: raw=4095[0m
+[0;32mI (25610) ADC: raw=4095[0m
+[0;32mI (25710) ADC: raw=4095[0m
+[0;32mI (25810) ADC: raw=4095[0m
+[0;32mI (25910) ADC: raw=4095[0m
+[0;32mI (26010) ADC: raw=4095[0m
+[0;32mI (26110) ADC: raw=4095[0m
+[0;32mI (26210) ADC: raw=4095[0m
+[0;32mI (26310) ADC: raw=4095[0m
+[0;32mI (26410) ADC: raw=4095[0m
+[0;32mI (26510) ADC: raw=4095[0m
+[0;32mI (26610) ADC: raw=4095[0m
+[0;32mI (26710) ADC: raw=4095[0m
+[0;32mI (26810) ADC: raw=4095[0m
+[0;32mI (26910) ADC: raw=4095[0m
+[0;32mI (27010) ADC: raw=3895[0m
+[0;32mI (27110) ADC: raw=3664[0m
+[0;32mI (27210) ADC: raw=3416[0m
+[0;32mI (27310) ADC: raw=3196[0m
+[0;32mI (27410) ADC: raw=3019[0m
+[0;32mI (27510) ADC: raw=2847[0m
+[0;32mI (27610) ADC: raw=2684[0m
+[0;32mI (27710) ADC: raw=2600[0m
+[0;32mI (27810) ADC: raw=2602[0m
+[0;32mI (27910) ADC: raw=2604[0m
+[0;32mI (28010) ADC: raw=2604[0m
+[0;32mI (28110) ADC: raw=2591[0m
+[0;32mI (28210) ADC: raw=2447[0m
+[0;32mI (28310) ADC: raw=2190[0m
+[0;32mI (28410) ADC: raw=1853[0m
+[0;32mI (28510) ADC: raw=1576[0m
+[0;32mI (28610) ADC: raw=1531[0m
+[0;32mI (28710) ADC: raw=1531[0m
+[0;32mI (28810) ADC: raw=1528[0m
+[0;32mI (28910) ADC: raw=1534[0m
+[0;32mI (29010) ADC: raw=1530[0m
+[0;32mI (29110) ADC: raw=1531[0m
+[0;32mI (29210) ADC: raw=1530[0m
+[0;32mI (29310) ADC: raw=1530[0m
+[0;32mI (29410) ADC: raw=1530[0m
+[0;32mI (29510) ADC: raw=1519[0m
+[0;32mI (29610) ADC: raw=1531[0m
+[0;32mI (29710) ADC: raw=1530[0m
+[0;32mI (29810) ADC: raw=1531[0m
+[0;32mI (29910) ADC: raw=1530[0m
+[0;32mI (30010) ADC: raw=1530[0m
+[0;32mI (30110) ADC: raw=1531[0m
+[0;32mI (30210) ADC: raw=1530[0m
+[0;32mI (30310) ADC: raw=1530[0m
+[0;32mI (30410) ADC: raw=1527[0m
+[0;32mI (30510) ADC: raw=1531[0m
+[0;32mI (30610) ADC: raw=1530[0m
+[0;32mI (30710) ADC: raw=1530[0m
+[0;32mI (30810) ADC: raw=1530[0m
+[0;32mI (30910) ADC: raw=1530[0m
+[0;32mI (31010) ADC: raw=1531[0m
+[0;32mI (31110) ADC: raw=1531[0m
+[0;32mI (31210) ADC: raw=1530[0m
+[0;32mI (31310) ADC: raw=1528[0m
+[0;32mI (31410) ADC: raw=1526[0m
+[0;32mI (31510) ADC: raw=1530[0m
+[0;32mI (31610) ADC: raw=1529[0m
+[0;32mI (31710) ADC: raw=1531[0m
+[0;32mI (31810) ADC: raw=1530[0m
+[0;32mI (31910) ADC: raw=1531[0m
+[0;32mI (32010) ADC: raw=1528[0m
+[0;32mI (32110) ADC: raw=1531[0m
+[0;32mI (32210) ADC: raw=1529[0m
+[0;32mI (32310) ADC: raw=1528[0m
+[0;32mI (32410) ADC: raw=1530[0m
+[0;32mI (32510) ADC: raw=1530[0m
+[0;32mI (32610) ADC: raw=1530[0m
+[0;32mI (32710) ADC: raw=1530[0m
+[0;32mI (32810) ADC: raw=1528[0m
+[0;32mI (32910) ADC: raw=1529[0m
+[0;32mI (33010) ADC: raw=1544[0m
+[0;32mI (33110) ADC: raw=1530[0m
+[0;32mI (33210) ADC: raw=1530[0m
+[0;32mI (33310) ADC: raw=1531[0m
+[0;32mI (33410) ADC: raw=1529[0m
+[0;32mI (33510) ADC: raw=1518[0m
+[0;32mI (33610) ADC: raw=1529[0m
+[0;32mI (33710) ADC: raw=1530[0m
+[0;32mI (33810) ADC: raw=1530[0m
+[0;32mI (33910) ADC: raw=1530[0m
+[0;32mI (34010) ADC: raw=1530[0m
+[0;32mI (34110) ADC: raw=1532[0m
+[0;32mI (34210) ADC: raw=1531[0m
+[0;32mI (34310) ADC: raw=1530[0m
+[0;32mI (34410) ADC: raw=1529[0m
+[0;32mI (34510) ADC: raw=1530[0m
+[0;32mI (34610) ADC: raw=1528[0m
+[0;32mI (34710) ADC: raw=1532[0m
+[0;32mI (34810) ADC: raw=1531[0m
+[0;32mI (34910) ADC: raw=1530[0m
+[0;32mI (35010) ADC: raw=1531[0m
+[0;32mI (35110) ADC: raw=1531[0m
+[0;32mI (35210) ADC: raw=1531[0m
+[0;32mI (35310) ADC: raw=1529[0m
+[0;32mI (35410) ADC: raw=1528[0m
+[0;32mI (35510) ADC: raw=1529[0m
+[0;32mI (35610) ADC: raw=1530[0m
+[0;32mI (35710) ADC: raw=1532[0m
+[0;32mI (35810) ADC: raw=1532[0m
+[0;32mI (35910) ADC: raw=1531[0m
+[0;32mI (36010) ADC: raw=1530[0m
+[0;32mI (36110) ADC: raw=1529[0m
+[0;32mI (36210) ADC: raw=1529[0m
+[0;32mI (36310) ADC: raw=1530[0m
+[0;32mI (36410) ADC: raw=1530[0m
+[0;32mI (36510) ADC: raw=1531[0m
+[0;32mI (36610) ADC: raw=1530[0m
+[0;32mI (36710) ADC: raw=1530[0m
+[0;32mI (36810) ADC: raw=1531[0m
+[0;32mI (36910) ADC: raw=1531[0m
+[0;32mI (37010) ADC: raw=1530[0m
+[0;32mI (37110) ADC: raw=1533[0m
+[0;32mI (37210) ADC: raw=1530[0m
+[0;32mI (37310) ADC: raw=1531[0m
+[0;32mI (37410) ADC: raw=1536[0m
+[0;32mI (37510) ADC: raw=1530[0m
+[0;32mI (37610) ADC: raw=1531[0m
+[0;32mI (37710) ADC: raw=1532[0m
+[0;32mI (37810) ADC: raw=1529[0m
+[0;32mI (37910) ADC: raw=1529[0m
+[0;32mI (38010) ADC: raw=1530[0m
+[0;32mI (38110) ADC: raw=1532[0m
+[0;32mI (38210) ADC: raw=1531[0m
+[0;32mI (38310) ADC: raw=1530[0m
+[0;32mI (38410) ADC: raw=1528[0m
+[0;32mI (38510) ADC: raw=1533[0m
+[0;32mI (38610) ADC: raw=1530[0m
+[0;32mI (38710) ADC: raw=1532[0m
+[0;32mI (38810) ADC: raw=1529[0m
+[0;32mI (38910) ADC: raw=1531[0m
+[0;32mI (39010) ADC: raw=1531[0m
+[0;32mI (39110) ADC: raw=1529[0m
+[0;32mI (39210) ADC: raw=1531[0m
+[0;32mI (39310) ADC: raw=1531[0m
+[0;32mI (39410) ADC: raw=1530[0m
+[0;32mI (39510) ADC: raw=1528[0m
+[0;32mI (39610) ADC: raw=1530[0m
+[0;32mI (39710) ADC: raw=1532[0m
+[0;32mI (39810) ADC: raw=1530[0m
+[0;32mI (39910) ADC: raw=1531[0m
+[0;32mI (40010) ADC: raw=1530[0m
+[0;32mI (40110) ADC: raw=1530[0m
+[0;32mI (40210) ADC: raw=1530[0m
+[0;32mI (40310) ADC: raw=1528[0m
+[0;32mI (40410) ADC: raw=1532[0m
+[0;32mI (40510) ADC: raw=1531[0m
+[0;32mI (40610) ADC: raw=1532[0m
+[0;32mI (40710) ADC: raw=1530[0m
+[0;32mI (40810) ADC: raw=1529[0m
+[0;32mI (40910) ADC: raw=1529[0m
+[0;32mI (41010) ADC: raw=1530[0m
+[0;32mI (41110) ADC: raw=1531[0m
+[0;32mI (41210) ADC: raw=1530[0m
+[0;32mI (41310) ADC: raw=1531[0m
+[0;32mI (41410) ADC: raw=1528[0m
+[0;32mI (41510) ADC: raw=1545[0m
+[0;32mI (41610) ADC: raw=1530[0m
+[0;32mI (41710) ADC: raw=1529[0m
+[0;32mI (41810) ADC: raw=1529[0m
+[0;32mI (41910) ADC: raw=1532[0m
+[0;32mI (42010) ADC: raw=1531[0m
+[0;32mI (42110) ADC: raw=1529[0m
+[0;32mI (42210) ADC: raw=1530[0m
+[0;32mI (42310) ADC: raw=1532[0m
+[0;32mI (42410) ADC: raw=1531[0m
+[0;32mI (42510) ADC: raw=1530[0m
+[0;32mI (42610) ADC: raw=1532[0m
+[0;32mI (42710) ADC: raw=1530[0m
+[0;32mI (42810) ADC: raw=1531[0m
+[0;32mI (42910) ADC: raw=1531[0m
+[0;32mI (43010) ADC: raw=1530[0m
+[0;32mI (43110) ADC: raw=1515[0m
+[0;32mI (43210) ADC: raw=1530[0m
+[0;32mI (43310) ADC: raw=1532[0m
+[0;32mI (43410) ADC: raw=1531[0m

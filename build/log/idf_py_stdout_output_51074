@@ -1,0 +1,65 @@
+[1/10] Performing build step for 'bootloader'
+[1/1] cd /home/maximomariani/esp/proyecto-adc-pote/build/bootloader/esp-idf/esptool_py && /home/maximomariani/.espressif/python_env/idf5.3_py3.12_env/bin/python /home/maximomariani/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 bootloader 0x0 /home/maximomariani/esp/proyecto-adc-pote/build/bootloader/bootloader.bin
+Bootloader binary size 0x5180 bytes. 0x2e80 bytes (36%) free.
+[2/10] No install step for 'bootloader'
+[3/10] Building C object esp-idf/main/CMakeFiles/__idf_main.dir/proyecto-adc-pote.c.obj
+/home/maximomariani/esp/proyecto-adc-pote/main/proyecto-adc-pote.c: In function 'app_main':
+/home/maximomariani/esp/proyecto-adc-pote/main/proyecto-adc-pote.c:26:9: warning: 'ADC_ATTEN_DB_11' is deprecated [-Wdeprecated-declarations]
+   26 |         .atten = ADC_ATTEN_DB_11,
+      |         ^
+In file included from /home/maximomariani/esp/esp-idf/components/esp_adc/include/esp_adc/adc_oneshot.h:12,
+                 from /home/maximomariani/esp/proyecto-adc-pote/main/proyecto-adc-pote.c:6:
+/home/maximomariani/esp/esp-idf/components/hal/include/hal/adc_types.h:51:5: note: declared here
+   51 |     ADC_ATTEN_DB_11 __attribute__((deprecated)) = ADC_ATTEN_DB_12,  ///<This is deprecated, it behaves the same as `ADC_ATTEN_DB_12`
+      |     ^~~~~~~~~~~~~~~
+[4/10] Linking C static library esp-idf/main/libmain.a
+[5/10] Completed 'bootloader'
+[6/10] Generating ld/sections.ld
+[7/10] Linking CXX executable proyecto-adc-pote.elf
+[8/10] Generating binary image from built executable
+esptool.py v4.10.0
+Creating esp32c3 image...
+Merged 1 ELF section
+Successfully created esp32c3 image.
+Generated /home/maximomariani/esp/proyecto-adc-pote/build/proyecto-adc-pote.bin
+[9/10] cd /home/maximomariani/esp/proyecto-adc-pote/build/esp-idf/esptool_py && /home/maximomariani/.espressif/python_env/idf5.3_py3.12_env/bin/python /home/maximomariani/esp/esp-idf/components/partition_table/check_sizes.py --offset 0x8000 partition --type app /home/maximomariani/esp/proyecto-adc-pote/build/partition_table/partition-table.bin /home/maximomariani/esp/proyecto-adc-pote/build/proyecto-adc-pote.bin
+proyecto-adc-pote.bin binary size 0x2d750 bytes. Smallest app partition is 0x100000 bytes. 0xd28b0 bytes (82%) free.
+[9/10] cd /home/maximomariani/esp/esp-idf/components/esptool_py && /usr/bin/cmake -D IDF_PATH=/home/maximomariani/esp/esp-idf -D "SERIAL_TOOL=/home/maximomariani/.espressif/python_env/idf5.3_py3.12_env/bin/python;;/home/maximomariani/esp/esp-idf/components/esptool_py/esptool/esptool.py;--chip;esp32c3" -D "SERIAL_TOOL_ARGS=--before=default_reset;--after=hard_reset;write_flash;@flash_args" -D WORKING_DIRECTORY=/home/maximomariani/esp/proyecto-adc-pote/build -P /home/maximomariani/esp/esp-idf/components/esptool_py/run_serial_tool.cmake
+esptool.py --chip esp32c3 -p /dev/ttyUSB0 -b 460800 --before=default_reset --after=hard_reset write_flash --flash_mode dio --flash_freq 80m --flash_size 2MB 0x0 bootloader/bootloader.bin 0x10000 proyecto-adc-pote.bin 0x8000 partition_table/partition-table.bin
+esptool.py v4.10.0
+Serial port /dev/ttyUSB0
+Connecting....
+Chip is ESP32-C3 (QFN32) (revision v0.3)
+Features: WiFi, BLE
+Crystal is 40MHz
+MAC: 58:cf:79:d7:ff:14
+Uploading stub...
+Running stub...
+Stub running...
+Changing baud rate to 460800
+Changed.
+Configuring flash size...
+Flash will be erased from 0x00000000 to 0x00005fff...
+Flash will be erased from 0x00010000 to 0x0003dfff...
+Flash will be erased from 0x00008000 to 0x00008fff...
+SHA digest in image updated
+Compressed 20864 bytes to 12759...
+Writing at 0x00000000... (100 %)
+Wrote 20864 bytes (12759 compressed) at 0x00000000 in 0.7 seconds (effective 253.7 kbit/s)...
+Hash of data verified.
+Compressed 186192 bytes to 97336...
+Writing at 0x00010000... (16 %)
+Writing at 0x0001ae81... (33 %)
+Writing at 0x00021375... (50 %)
+Writing at 0x000284cc... (66 %)
+Writing at 0x0002f767... (83 %)
+Writing at 0x00036b15... (100 %)
+Wrote 186192 bytes (97336 compressed) at 0x00010000 in 3.4 seconds (effective 439.1 kbit/s)...
+Hash of data verified.
+Compressed 3072 bytes to 103...
+Writing at 0x00008000... (100 %)
+Wrote 3072 bytes (103 compressed) at 0x00008000 in 0.1 seconds (effective 279.6 kbit/s)...
+Hash of data verified.
+
+Leaving...
+Hard resetting via RTS pin...
